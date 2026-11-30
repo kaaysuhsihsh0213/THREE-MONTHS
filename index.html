@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffe3ee">
+  <title>Three Months of Us ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Parisienne&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating hearts + twinkling stars (filled by script.js) -->
+  <div class="sky" id="sky" aria-hidden="true"></div>
+
+  <!-- 1. OPENING SCREEN -->
+  <section class="welcome" id="welcome">
+    <div class="welcome-inner">
+      <div class="big-heart" aria-hidden="true">💗</div>
+      <h1 class="script welcome-title">Hey, Jaanuu! ❤️</h1>
+      <p class="welcome-sub" id="welcomeSub">Guess what? We've completed THREE MONTHS together! 🥹</p>
+      <button class="btn" id="openBtn" type="button">Open our little world 💗</button>
+    </div>
+  </section>
+
+  <!-- MAIN WEBSITE -->
+  <main class="main" id="main" hidden>
+
+    <!-- 2. PHOTOS -->
+    <section class="section" id="memories">
+      <h2 class="script section-title">Our Little Memories 📸</h2>
+
+      <div class="memory" id="memoryBox">
+        <div class="memory-card" id="memoryCard">
+          <div class="photo-frame">
+            <img id="memoryImg" src="photo1.png" alt="Memory 1">
+          </div>
+          <p class="caption" id="caption"></p>
+        </div>
+
+        <p class="memory-end" id="memoryEnd" hidden>
+          Ten little memories, and so many more waiting for us. ❤️
+        </p>
+
+        <p class="progress" id="progress" aria-live="polite">Memory 1 of 10</p>
+        <button class="btn" id="nextBtn" type="button">Next Memory ❤️</button>
+      </div>
+    </section>
+
+    <!-- 3. MESSAGES -->
+    <section class="section" id="messages">
+      <h2 class="script section-title">Our Little Messages 💌</h2>
+      <p class="hint">Tap a card to open it</p>
+      <div class="cards" id="cards"></div>
+    </section>
+
+    <!-- 4. LETTER -->
+    <section class="section" id="letterSection">
+      <h2 class="script section-title">Our Anniversary Letter 💕</h2>
+
+      <button class="envelope" id="envelope" type="button" aria-label="Open the letter">
+        <span class="env-back"></span>
+        <span class="env-flap"></span>
+        <span class="env-front"></span>
+        <span class="env-seal" aria-hidden="true">❤️</span>
+      </button>
+      <p class="hint" id="envHint">Tap the envelope</p>
+
+      <article class="letter" id="letter" hidden></article>
+    </section>
+
+    <!-- 5. FINAL SCREEN -->
+    <section class="section final" id="final" hidden>
+      <div class="big-heart" aria-hidden="true">💖</div>
+      <h2 class="script final-title">Three months down... ❤️</h2>
+      <p class="final-text">More memories to make, more smiles to share, and more little moments to treasure.</p>
+      <p class="script final-happy">Happy 3 Months, Jaanuu! 🥹💗</p>
+      <button class="btn" id="replayBtn" type="button">Read our story again ↻</button>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
